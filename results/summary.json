@@ -1,0 +1,12 @@
+{
+  "graphs": 512,
+  "graph_node_pairs": 1536,
+  "citation_present_without_source_pairs": 192,
+  "graphs_with_cited_without_source": 99,
+  "traceable_pairs": 1152,
+  "direct_only_missed_pairs": 384,
+  "graphs_with_untraceable_cycle": 51,
+  "present_anchor_trials": 768,
+  "lost_node_paths": 672,
+  "sha256": "7bc495ccc7d08c277943ad1c5383cad29da1608f326f08122b2a7964c7cd0c5d"
+}
