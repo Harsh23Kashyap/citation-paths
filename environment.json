@@ -1,0 +1,8 @@
+{
+  "python": "3.14.7",
+  "node_for_optional_frontend_check": "v24.4.0",
+  "primary_dependencies": "Python standard library",
+  "models": "none",
+  "data": "authored512graphcensus",
+  "fresh_environment_reproduction": false
+}

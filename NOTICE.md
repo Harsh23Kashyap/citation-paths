@@ -1,0 +1,1 @@
+Independently authored code and synthetic graph data under MIT. Public syllabi are cited but not copied or adapted into course materials. No textbook, student work, instructor assignment, legal client data or source assets are redistributed. No endorsement by Marvin Cable or UMass Amherst.
