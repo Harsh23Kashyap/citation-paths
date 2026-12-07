@@ -1,0 +1,13 @@
+{
+  "stage": "Actual prepublication allowlist review",
+  "files": 28,
+  "patterns": [
+    "private_key",
+    "github_token",
+    "fine_token",
+    "aws_key",
+    "sk_key"
+  ],
+  "hits": [],
+  "limits": "Fivecredentialpatterns; notuniversalabsenceproof"
+}
